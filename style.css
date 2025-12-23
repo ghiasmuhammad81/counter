@@ -1,0 +1,17 @@
+button{background-color: black;
+    width: 70px;
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+}
+body{
+    background: wheat;
+}
+h1{
+    color: blue;
+}
+#container{
+    margin-top: 90px;
+    text-align: center;
+    padding: 70px;
+}
